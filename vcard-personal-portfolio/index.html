@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vCard - Personal Portfolio</title>
+
+    <!--
+    - favicon
+  -->
+    <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon" />
+
+    <!--
+    - custom css link
+  -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!--
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <!--
+    - #MAIN
+  -->
+
+    <main>
+        <!--
+      - #SIDEBAR
+    -->
+
+        <aside class="sidebar" data-sidebar>
+            <div class="sidebar-info">
+                <figure class="avatar-box">
+                    <img src="./assets/images/profile.jpeg" alt="Richard hanrick" width="80"
+                        style="border-radius: 8px" />
+                </figure>
+
+                <div class="info-content">
+                    <h1 class="name" title="Richard hanrick">Mohamed Darify</h1>
+
+                    <p class="title" style="font-weight: 800">Full Stack Developer</p>
+                </div>
+
+                <button class="info_more-btn" data-sidebar-btn>
+                    <span>Show Contacts</span>
+
+                    <ion-icon name="chevron-down"></ion-icon>
+                </button>
+            </div>
+
+            <div class="sidebar-info_more">
+                <div class="separator"></div>
+
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+
+                            <a href="mailto:richard@example.com" class="contact-link">darify1337@gmail.com</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="phone-portrait-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Phone</p>
+
+                            <a href="tel:+12133522795" class="contact-link">+212706275419</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="calendar-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Birthday</p>
+
+                            <time datetime="1982-06-23">November 09, 1995</time>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="location-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Location</p>
+
+                            <address>Casablanca, Morocco</address>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="separator"></div>
+
+                <ul class="social-list">
+                    <li class="social-item">
+                        <a href="#" class="social-link">
+                            <ion-icon name="logo-facebook"></ion-icon>
+                        </a>
+                    </li>
+
+                    <li class="social-item">
+                        <a href="#" class="social-link">
+                            <ion-icon name="logo-twitter"></ion-icon>
+                        </a>
+                    </li>
+
+                    <li class="social-item">
+                        <a href="#" class="social-link">
+                            <ion-icon name="logo-instagram"></ion-icon>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <!--
+      - #main-content
+    -->
+
+        <div class="main-content">
+            <!--
+        - #NAVBAR
+      -->
+
+            <nav class="navbar">
+                <ul class="navbar-list">
+                    <li class="navbar-item">
+                        <button class="navbar-link active" data-nav-link>About</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link>Education</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link>Portfolio</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link>Experience</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link>Contact</button>
+                    </li>
+                </ul>
+            </nav>
+
+            <!--
+        - #ABOUT
+      -->
+
+            <article class="about active" data-page="about">
+                <header>
+                    <h2 class="h2 article-title">About me</h2>
+                </header>
+
+                <section class="about-text">
+                    <p style="font-weight: 800;">
+                        I'm a Full Stack Web Developer with experience of building modern
+                        applications using TypeScript, ReactJS, and NextJS. Skilled in
+                        both front- end and back-end development, I specialize in REST
+                        APIs, Tailwind, and NestJS, while using Docker for efficient
+                        DevOps.
+                    </p>
+
+                    <p style="font-weight: 800;">
+                        My job is to build websites that are not only functional and
+                        user-friendly but also visually engaging. I focus on blending
+                        performance with creativity—adding a personal touch to every
+                        project to ensure your brand stands out. My goal is to effectively
+                        communicate your message and identity through modern web design,
+                        and I've had the opportunity to create solutions for
+                        well-recognized brands.
+                    </p>
+                </section>
+
+                <!--
+          - service
+        -->
+
+                <section class="service">
+                    <h3 class="h3 service-title">What i'm doing</h3>
+
+                    <!-- <ul class="service-list"> -->
+                    <li class="service-item">
+                        <div class="service-icon-box">
+                            <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40" />
+                        </div>
+
+                        <div class="service-content-box">
+                            <h4 class="h4 service-item-title">Web development</h4>
+
+                            <p class="service-item-text">
+                                I build modern, scalable, and user-friendly websites tailored to your needs.
+                                From front-end design to back-end logic, I ensure fast performance, clean code,
+                                and seamless user experiences that bring your ideas to life.
+                            </p>
+
+                        </div>
+                    </li>
+                    <!-- </ul> -->
+                </section>
+
+                <!--
+          - testimonials
+        -->
+                <section class="testimonials">
+                    <h3 class="h3 testimonials-title">💻 Tech Stack</h3>
+
+                    <ul class="testimonials-list has-scrollbar">
+                        <!-- Priority Tech -->
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"
+                                alt="TypeScript" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/next-black?style=for-the-badge&logo=next.js&logoColor=white"
+                                alt="Next.js" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"
+                                alt="React" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white"
+                                alt="NestJS" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/java-%23f8981d.svg?style=for-the-badge&logo=java&logoColor=white"
+                                alt="Java" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/springboot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white"
+                                alt="Spring Boot" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white"
+                                alt="Go" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white"
+                                alt="Kubernetes" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/gRPC-2D3748?style=for-the-badge&logo=grpc&logoColor=white"
+                                alt="gRPC" />
+                        </li>
+
+                        <!-- Other Languages -->
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"
+                                alt="JavaScript" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white"
+                                alt="C" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"
+                                alt="C++" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"
+                                alt="HTML5" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"
+                                alt="CSS3" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/sass-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white"
+                                alt="SASS" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white"
+                                alt="Swift" />
+                        </li>
+
+                        <!-- Frameworks & Libraries -->
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/fastapi-005571?style=for-the-badge&logo=fastapi"
+                                alt="FastAPI" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white"
+                                alt="Redux" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/context--api-000000?style=for-the-badge&logo=react"
+                                alt="Context API" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/react_hook_form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white"
+                                alt="React Hook Form" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/react_router-CA4245?style=for-the-badge&logo=react-router&logoColor=white"
+                                alt="React Router" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/react_query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white"
+                                alt="React Query" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white"
+                                alt="DaisyUI" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/shadcn-%23000000.svg?style=for-the-badge&logo=shadcn&logoColor=white"
+                                alt="Shadcn UI" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white"
+                                alt="jQuery" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101"
+                                alt="Socket.io" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white"
+                                alt="Chart.js" />
+                        </li>
+
+                        <!-- Tools & DevOps -->
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"
+                                alt="Docker" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white"
+                                alt="Nginx" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"
+                                alt="Git" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"
+                                alt="GitHub" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/npm-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white"
+                                alt="NPM" />
+                        </li>
+
+                        <!-- Databases -->
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"
+                                alt="PostgreSQL" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/prisma-3982CE?style=for-the-badge&logo=prisma&logoColor=white"
+                                alt="Prisma" />
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/mariadb-003545?style=for-the-badge&logo=mariadb&logoColor=white"
+                                alt="MariaDB" />
+                        </li>
+
+                        <!-- Architecture -->
+                        <li class="testimonials-item">
+                            <a href="https://en.wikipedia.org/wiki/Microservices" target="_blank"><img
+                                    src="https://img.shields.io/badge/microservices-%2300C4CC.svg?style=for-the-badge&logo=microservices&logoColor=white"
+                                    alt="Microservices" /></a>
+                        </li>
+                        <li class="testimonials-item">
+                            <a href="https://www.rabbitmq.com/" target="_blank"><img
+                                    src="https://img.shields.io/badge/rabbitmq-%23FF6600.svg?style=for-the-badge&logo=rabbitmq&logoColor=white"
+                                    alt="RabbitMQ" /></a>
+                        </li>
+                        <li class="testimonials-item">
+                            <img src="https://img.shields.io/badge/graphql-%23e10098.svg?style=for-the-badge&logo=graphql&logoColor=white"
+                                alt="GraphQL" />
+                        </li>
+                    </ul>
+                </section>
+
+                <!--
+          - testimonials modal
+        -->
+
+                <div class="modal-container" data-modal-container>
+                    <div class="overlay" data-overlay></div>
+
+                    <section class="testimonials-modal">
+                        <button class="modal-close-btn" data-modal-close-btn>
+                            <ion-icon name="close-outline"></ion-icon>
+                        </button>
+
+                        <div class="modal-img-wrapper">
+                            <figure class="modal-avatar-box">
+                                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img />
+                            </figure>
+
+                            <img src="./assets/images/icon-quote.svg" alt="quote icon" />
+                        </div>
+
+                        <div class="modal-content">
+                            <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+
+                            <time datetime="2021-06-14">14 June, 2021</time>
+
+                            <div data-modal-text>
+                                <p>
+                                    Richard was hired to create a corporate identity. We were
+                                    very pleased with the work done. She has a lot of experience
+                                    and is very concerned about the needs of client. Lorem ipsum
+                                    dolor sit amet, ullamcous cididt consectetur adipiscing
+                                    elit, seds do et eiusmod tempor incididunt ut laborels
+                                    dolore magnarels alia.
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </article>
+
+            <!--
+        - #EDUCATION (formerly RESUME)
+      -->
+
+            <article class="resume" data-page="education">
+                <header>
+                    <h2 class="h2 article-title">Education</h2>
+                </header>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="book-outline"></ion-icon>
+                        </div>
+
+                        <!-- <h3 class="h3">Education</h3> -->
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">
+                                📌 UM6P – 1337 Coding School | Software Engineering Student
+                            </h4>
+
+                            <span>2022 – Present</span>
+
+                            <p class="timeline-text" style="font-weight: 800;">
+                                During my studies at 1337 coding school, I have been immersed in an intensive,
+                                project-based curriculum inspired by the 42 Network methodology, emphasizing
+                                peer-to-peer learning, problem-solving, and hands-on experience.
+
+                                Built multiple projects in C, C++, and system-level programming, strengthening my
+                                understanding of algorithms, data structures, and memory management.
+
+                                Gained expertise in Docker, Linux environments, and system design, applying DevOps
+                                practices to ensure scalability and reliability.
+
+                                Led the frontend development of a real-time multiplayer web application using JavaScript
+                                and WebSockets, delivering a responsive UI and smooth user interactions.
+
+                                Developed and deployed several full-stack applications with TypeScript, React, Next.js,
+                                NestJS, and REST APIs, combining strong front-end design with robust back-end
+                                architecture.
+
+                                Practiced strict peer-review workflows, debugging, and collaborative coding, ensuring
+                                clean, maintainable, and well-tested code.
+
+                                Experienced with CI/CD pipelines, Git, and version control, integrating best practices
+                                into every project.
+
+                                Expanded knowledge in cloud-native technologies like Docker and Kubernetes, while
+                                exploring microservices and gRPC for scalable web solutions.
+
+                                Through this experience, I not only honed my technical stack (TypeScript, React,
+                                Next.js, NestJS, Docker, Kubernetes, Git) but also developed a strong collaborative
+                                mindset and a passion for building modern web applications. I am highly motivated to
+                                work on challenging projects in web development, combining creativity with engineering
+                                to deliver impactful digital solutions.
+                            </p>
+                        </li>
+
+                    </ol>
+                </section>
+
+                
+            </article>
+
+            <!--
+        - #PORTFOLIO
+      -->
+
+            <article class="portfolio" data-page="portfolio">
+                <header>
+                    <h2 class="h2 article-title">Portfolio</h2>
+                </header>
+
+                <section class="projects">
+                    <ul class="filter-list">
+                        <li class="filter-item">
+                            <button class="active" data-filter-btn>All</button>
+                        </li>
+                    </ul>
+
+                    <div class="filter-select-box">
+                        <button class="filter-select" data-select>
+                            <div class="select-value" data-selecct-value>
+                                Select category
+                            </div>
+
+                            <div class="select-icon">
+                                <ion-icon name="chevron-down"></ion-icon>
+                            </div>
+                        </button>
+
+                        <ul class="select-list">
+                            <li class="select-item">
+                                <button data-select-item>All</button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <ul class="project-list">
+                        <li class="project-item active" data-filter-item data-category="web development">
+                            <a href="#">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy" />
+                                </figure>
+
+                                <h3 class="project-title">Finance</h3>
+
+                                <p class="project-category">Web development</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="web development">
+                            <a href="#">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="./assets/images/project-2.png" alt="orizon" loading="lazy" />
+                                </figure>
+
+                                <h3 class="project-title">Orizon</h3>
+
+                                <p class="project-category">Web development</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="web development">
+                            <a href="#">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="./assets/images/project-7.png" alt="summary" loading="lazy" />
+                                </figure>
+
+                                <h3 class="project-title">Summary</h3>
+
+                                <p class="project-category">Web development</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="web development">
+                            <a href="#">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="./assets/images/project-9.png" alt="arrival" loading="lazy" />
+                                </figure>
+
+                                <h3 class="project-title">Arrival</h3>
+
+                                <p class="project-category">Web development</p>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+            <!--
+        - #EXPERIENCE (formerly BLOG)
+      -->
+
+            <article class="blog" data-page="experience">
+                <header>
+                    <h2 class="h2 article-title">Experience</h2>
+                </header>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="book-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Experience</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">💼 E10Capital | TypeScript Full-Stack Engineer</h4>
+
+                            <span>November 2024 – juin 2025</span>
+
+                            <p class="timeline-text" style="font-weight: 800;">
+                                As a Full-Stack Engineer at E10Capital, I contributed to the development of modern,
+                                scalable web applications and enterprise-grade solutions. My responsibilities spanned
+                                both front-end and back-end development, with a focus on performance, security, and
+                                maintainability.
+
+                                Developed full-stack applications using Next.js, React, TypeScript, NestJS, TypeORM,
+                                PostgreSQL, and MongoDB, delivering responsive user interfaces and robust back-end
+                                services.
+
+                                Designed and implemented scalable microservices with Docker and Docker Compose,
+                                facilitating modular development and efficient deployment pipelines.
+
+                                Built and optimized RESTful APIs for seamless communication between front-end and
+                                back-end components, including state management and caching strategies.
+
+                                Integrated Stripe to enable secure multi-currency payment processing, enhancing the
+                                product's e-commerce capabilities.
+
+                                Ensured data privacy, and secure authentication using JWT, while
+                                protecting applications from common web vulnerabilities such as XSS and SQL injection.
+
+                                Maintained high code quality through thorough testing, peer reviews, and adherence to
+                                development best practices, contributing to stable and maintainable codebases.
+                                During this role, I strengthened my expertise in TypeScript, full-stack development,
+                                microservices, and secure web application practices, while gaining hands-on experience
+                                with modern web technologies and DevOps workflows.
+                            </p>
+                        </li>
+                    </ol>
+                </section>
+            </article>
+
+            <!--
+        - #CONTACT
+      -->
+
+            <article class="contact" data-page="contact">
+                <header>
+                    <h2 class="h2 article-title">Contact</h2>
+                </header>
+
+                <section class="mapbox" data-mapbox>
+                    <figure>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10656.460361339107!2d-7.632511767374589!3d33.57311095616744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7cd32d9c6a78b%3A0xb1b2a95d85f6d3f9!2sCasablanca%2C%20Morocco!5e0!3m2!1sen!2sma!4v1713360000000!5m2!1sen!2sma"
+                            width="400" height="300" loading="lazy"></iframe>
+                    </figure>
+                </section>
+
+                <section class="contact-form">
+                    <h3 class="h3 form-title">Contact Form</h3>
+
+                    <form action="#" class="form" data-form>
+                        <div class="input-wrapper">
+                            <input type="text" name="fullname" class="form-input" placeholder="Full name" required
+                                data-form-input />
+
+                            <input type="email" name="email" class="form-input" placeholder="Email address" required
+                                data-form-input />
+                        </div>
+
+                        <textarea name="message" class="form-input" placeholder="Your Message" required
+                            data-form-input></textarea>
+
+                        <button class="form-btn" type="submit" disabled data-form-btn>
+                            <ion-icon name="paper-plane"></ion-icon>
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <!--
+    - custom js link
+  -->
+    <script src="./assets/js/script.js"></script>
+
+    <!--
+    - ionicon link
+  -->
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
